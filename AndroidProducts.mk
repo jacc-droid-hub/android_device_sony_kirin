@@ -14,6 +14,16 @@
 # limitations under the License.
 #
 
+# One branch builds both LineageOS 17.1 and RR-Q: offer the product whose vendor config exists.
+ifneq ($(wildcard vendor/rr/config/common_full_phone.mk),)
+PRODUCT_MAKEFILES := \
+    $(LOCAL_DIR)/rr_kirin.mk
+
+COMMON_LUNCH_CHOICES := \
+    rr_kirin-user \
+    rr_kirin-userdebug \
+    rr_kirin-eng
+else
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_kirin.mk
 
@@ -21,3 +31,4 @@ COMMON_LUNCH_CHOICES := \
     lineage_kirin-user \
     lineage_kirin-userdebug \
     lineage_kirin-eng
+endif
