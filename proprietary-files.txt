@@ -10,7 +10,7 @@ vendor/etc/acdbdata/Sony/Sony_ganges_Headset_cal.acdb
 vendor/etc/acdbdata/Sony/Sony_ganges_Speaker_cal.acdb
 vendor/etc/acdbdata/Sony/workspaceFile_Sony_ganges.qwsp
 
-# Camera
+# Camera (libmmcamera2_iface_modules.so, libmmcamera2_imglib_modules.so, libmmcamera2_mct.so, libmmcamera2_stats_modules.so from I3123 53.1.A.3.134)
 vendor/lib/hw/camera.sdm660.so
 vendor/lib/libarcimageprocess.so
 vendor/lib/libarcsoft_antishaking.so
@@ -43,18 +43,18 @@ vendor/lib/libjpegehw.so
 vendor/lib/libmmcamera2_c2d_module.so
 vendor/lib/libmmcamera2_cpp_module.so
 vendor/lib/libmmcamera2_frame_algorithm.so
-vendor/lib/libmmcamera2_iface_modules.so
-vendor/lib/libmmcamera2_imglib_modules.so
+vendor/lib/libmmcamera2_iface_modules.so|863d2a2a3ef638ce4a68d1111f83ae135aee6ef4
+vendor/lib/libmmcamera2_imglib_modules.so|b77c75e6c5e0728a3eee2ef2be3d54723e754b1d
 vendor/lib/libmmcamera2_is.so
 vendor/lib/libmmcamera2_isp_modules.so
-vendor/lib/libmmcamera2_mct.so
+vendor/lib/libmmcamera2_mct.so|08dafe9bea8691417579456ceb9046a1c5d5341d
 vendor/lib/libmmcamera2_mct_shimlayer.so
 vendor/lib/libmmcamera2_pp_buf_mgr.so
 vendor/lib/libmmcamera2_pproc_modules.so
 vendor/lib/libmmcamera2_q3a_core.so
 vendor/lib/libmmcamera2_stats_algorithm.so
 vendor/lib/libmmcamera2_stats_lib.so
-vendor/lib/libmmcamera2_stats_modules.so
+vendor/lib/libmmcamera2_stats_modules.so|b1a0b2bcd7fc64e4903a8a3f21db5a5d90bff6eb
 vendor/lib/libmmcamera_arc_nighthawk.so
 vendor/lib/libmmcamera_arc_nighthawk_4k.so
 vendor/lib/libmmcamera_dbg.so
@@ -304,8 +304,8 @@ vendor/etc/4H8/ISO9000_2592x1944.ncf
 vendor/etc/4H8/ISO9000_3040x1712.ncf
 vendor/etc/4H8/ISO9000_3264x1400.ncf
 
-# Camera sensors
-vendor/lib/libmmcamera2_sensor_modules.so
+# Camera sensors (libmmcamera2_sensor_modules.so from I3123 53.1.A.3.134)
+vendor/lib/libmmcamera2_sensor_modules.so|a4987fe41404223dd09f33ea02dad32a773618ad
 vendor/lib/libmmcamera_isp_abf48.so
 vendor/lib/libmmcamera_isp_aec_bg_stats47.so
 vendor/lib/libmmcamera_isp_bf_stats47.so
@@ -393,8 +393,8 @@ vendor/lib64/libdevice_security_vendor.so
 vendor/lib64/libsuntory.so
 vendor/lib64/vendor.somc.hardware.security.secd@1.0.so
 
-# Secure Config Transfer
-vendor/bin/sct_service
+# Secure Config Transfer (sct_service from I3123 53.1.A.3.134)
+vendor/bin/sct_service|173b0adf648735d06b8e698be5e68a557c786f8c
 vendor/etc/init/sct_service.rc
 
 # Sensors
